@@ -4,7 +4,7 @@
 
 **Desarrollador Full Stack | Angular · NestJS · Node.js · TypeScript · PHP**
 
-[![Portfolio](https://img.shields.io/badge/Portafolio-Ver_portafolio-0B7285?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-monorepo-two.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portafolio-Ver_portafolio-0B7285?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/Edwinggomez98/portfolio-monorepo)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edwin-gomez-782a72289)
 [![Email](https://img.shields.io/badge/Email-Contacto-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:edwinggomez98@gmail.com)
 
@@ -64,7 +64,7 @@ Mi enfoque combina calidad técnica, rendimiento y soluciones alineadas con obje
 
 ## 📫 Contacto
 
-- 🌐 [Portafolio](https://portfolio-monorepo-two.vercel.app)
+- 🌐 [Portafolio](https://github.com/Edwinggomez98/portfolio-monorepo)
 - 💼 [LinkedIn](https://www.linkedin.com/in/edwin-gomez-782a72289)
 - ✉️ [edwinggomez98@gmail.com](mailto:edwinggomez98@gmail.com)
 
